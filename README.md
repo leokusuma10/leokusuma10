@@ -1,22 +1,22 @@
-### Welcome to leokusuma10's corner of GitHub 👋
+### Welcome to Milo Wibowo's corner of GitHub 👋
 
-Frontend engineer focused on fast, accessible interfaces — fewer dependencies, fewer surprises. Based in Gunungkalong.
+Frontend engineer focused on fast, accessible interfaces — fewer dependencies, fewer surprises. Based in Gunungkalong, Indonesia.
 
 <table>
   <tr>
     <td width="55%" valign="top">
       <ul>
         <li>📝 I keep notes about small tools, clean READMEs and readable diffs</li>
-        <li>💬 Ask me about PHP</li>
+        <li>💬 Ask me about JavaScript</li>
         <li>🎯 This year's goal: make my next project a little simpler than the last</li>
         <li>📚 Currently reading whatever the docs link to</li>
         <li>🧪 I prefer boring solutions that work</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/PHP-3a86ff?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-        <img src="https://img.shields.io/badge/Laravel-3a86ff?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
-        <img src="https://img.shields.io/badge/MySQL-3a86ff?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-        <img src="https://img.shields.io/badge/Livewire-3a86ff?style=for-the-badge&logoColor=white" alt="Livewire" />
+        <img src="https://img.shields.io/badge/JavaScript-69a4e6?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/Vite-69a4e6?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+        <img src="https://img.shields.io/badge/ESLint-69a4e6?style=for-the-badge&logoColor=white" alt="ESLint" />
+        <img src="https://img.shields.io/badge/Prettier-69a4e6?style=for-the-badge&logoColor=white" alt="Prettier" />
       </p>
     </td>
     <td width="45%" valign="top">
@@ -28,15 +28,15 @@ Frontend engineer focused on fast, accessible interfaces — fewer dependencies,
 
 **Currently**
 
-- 🧭 mapping a codebase I inherited
-- 🧹 deleting more than I add
-- 🌤️ a walk between deploys
+- 🐛 chasing a bug that only shows up on Fridays
+- 🏃 squeezing in a short run before the build
+- 🚀 preparing a small weekend release
 
 ---
 
 <p align="left">
   <img src="https://img.shields.io/github/followers/leokusuma10?label=Followers&style=social" alt="Followers" />
-  <a href="https://github.com/leokusuma10"><img src="https://img.shields.io/badge/GitHub-@leokusuma10-3a86ff?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://github.com/leokusuma10"><img src="https://img.shields.io/badge/GitHub-@leokusuma10-69a4e6?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
-<sub>If any of my repos helps you, drop a star — it means a lot.</sub>
+<sub>Thanks for stopping by — issues and pull requests are always welcome.</sub>
